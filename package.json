@@ -1,0 +1,13 @@
+{
+  "name": "lesson-6-js-home",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hhome.js",
+  "scripts": {
+    "start": "lite-server"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
